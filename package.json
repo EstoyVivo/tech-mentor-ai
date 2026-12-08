@@ -1,0 +1,12 @@
+{
+  "name": "tech-mentor-ai",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix apps/web run dev",
+    "build": "npm --prefix apps/web run build",
+    "catalog": "node scripts/build-seed.mjs",
+    "test:agent": "deno test --allow-env --config supabase/functions/agent/deno.json supabase/functions/agent",
+    "check:agent": "deno check --config supabase/functions/agent/deno.json supabase/functions/agent/index.ts",
+    "e2e": "node scripts/e2e.mjs"
+  }
+}
